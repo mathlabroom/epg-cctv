@@ -1560,14 +1560,17 @@
   <programme start="20261129095900 +0800" stop="20261129110000 +0800" channel="cctv5plus">
     <title lang="zh">实况录像-2026/2027赛季速度滑冰世界杯 日本带广站 1</title>
   </programme>
-  <programme start="20261129110000 +0800" stop="20261129130000 +0800" channel="cctv5plus">
-    <title lang="zh">2026年国际乒联混合团体世界杯-第一阶段1</title>
-  </programme>
-  <programme start="20261129130000 +0800" stop="20261129143000 +0800" channel="cctv5plus">
+  <programme start="20261129110000 +0800" stop="20261129113000 +0800" channel="cctv5plus">
     <title lang="zh">2026/2027赛季欧洲篮球联赛-第13轮（拜仁慕尼黑-巴斯克尼亚）（4K）</title>
   </programme>
-  <programme start="20261129143000 +0800" stop="20261129155900 +0800" channel="cctv5plus">
-    <title lang="zh">国际足球赛场-26-27赛季英超联赛第11轮 切尔西—利兹联（4K）</title>
+  <programme start="20261129113000 +0800" stop="20261129130000 +0800" channel="cctv5plus">
+    <title lang="zh">2026/2027英格兰足球超级联赛-第11轮集锦（4K）</title>
+  </programme>
+  <programme start="20261129130000 +0800" stop="20261129150300 +0800" channel="cctv5plus">
+    <title lang="zh">2026年国际乒联混合团体世界杯-第一阶段（中国香港-瑞典）</title>
+  </programme>
+  <programme start="20261129150300 +0800" stop="20261129155900 +0800" channel="cctv5plus">
+    <title lang="zh">实况录像-2026年世界举重锦标赛 6</title>
   </programme>
   <programme start="20261129155900 +0800" stop="20261129173000 +0800" channel="cctv5plus">
     <title lang="zh">实况录像-2026年世界体操锦标赛 女子团体决赛</title>
