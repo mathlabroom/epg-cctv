@@ -33,7 +33,7 @@ CHANNELS = {
 def get_date_list():
     """获取今天、明天、后天的日期列表 (格式: YYYYMMDD)"""
     today = datetime.now()
-    return [(today + timedelta(days=i)).strftime("%Y%m%d") for i in range(3)]
+    return [(today + timedelta(days=i)).strftime("%Y%m%d") for i in range(7)]
 
 def format_xmltv_time(date_str, time_str):
     """将日期(YYYYMMDD)和时间(HH:MM)转换为 XMLTV 标准时间格式 (YYYYMMDDHHMMSS +0800)"""
