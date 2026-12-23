@@ -151,7 +151,7 @@
     <title lang="zh">前情提要-家在澳门-第9集</title>
   </programme>
   <programme start="20261223210600 +0800" stop="20261223220000 +0800" channel="cctv1">
-    <title lang="zh">家在澳门9/28</title>
+    <title lang="zh">家在澳门第9集</title>
   </programme>
   <programme start="20261223220000 +0800" stop="20261223223900 +0800" channel="cctv1">
     <title lang="zh">晚间新闻</title>
@@ -249,10 +249,10 @@
   <programme start="20261224200800 +0800" stop="20261224210100 +0800" channel="cctv1">
     <title lang="zh">尺牍情深——习近平书信里的故事-4</title>
   </programme>
-  <programme start="20261224210100 +0800" stop="20261224210200 +0800" channel="cctv1">
+  <programme start="20261224210100 +0800" stop="20261224210500 +0800" channel="cctv1">
     <title lang="zh">前情提要-家在澳门-第10集</title>
   </programme>
-  <programme start="20261224210200 +0800" stop="20261224220000 +0800" channel="cctv1">
+  <programme start="20261224210500 +0800" stop="20261224220000 +0800" channel="cctv1">
     <title lang="zh">家在澳门10/28</title>
   </programme>
   <programme start="20261224220000 +0800" stop="20261224223900 +0800" channel="cctv1">
@@ -363,17 +363,23 @@
   <programme start="20261225223900 +0800" stop="20261225233700 +0800" channel="cctv1">
     <title lang="zh">左宗棠收复新疆-金瓯无缺</title>
   </programme>
-  <programme start="20261225233700 +0800" stop="20261226011500 +0800" channel="cctv1">
-    <title lang="zh">三餐四季（第三季）-5广东</title>
+  <programme start="20261225233700 +0800" stop="20261226002300 +0800" channel="cctv1">
+    <title lang="zh">周末一起看电影-9</title>
   </programme>
-  <programme start="20261226011500 +0800" stop="20261226015900 +0800" channel="cctv1">
+  <programme start="20261226002300 +0800" stop="20261226010700 +0800" channel="cctv1">
     <title lang="zh">生活早参考-特别节目（生活圈）2026-25（精编）</title>
   </programme>
-  <programme start="20261226015900 +0800" stop="20261226022900 +0800" channel="cctv1">
+  <programme start="20261226010700 +0800" stop="20261226013500 +0800" channel="cctv1">
+    <title lang="zh">今日说法-2026-237</title>
+  </programme>
+  <programme start="20261226013500 +0800" stop="20261226020500 +0800" channel="cctv1">
     <title lang="zh">晚间新闻</title>
   </programme>
-  <programme start="20261226022900 +0800" stop="20261226024000 +0800" channel="cctv1">
-    <title lang="zh">中华古树-项王手植槐（4K）</title>
+  <programme start="20261226020500 +0800" stop="20261226021000 +0800" channel="cctv1">
+    <title lang="zh">三餐四季-宣传片</title>
+  </programme>
+  <programme start="20261226021000 +0800" stop="20261226024000 +0800" channel="cctv1">
+    <title lang="zh">文脉春秋-2026-9</title>
   </programme>
   <programme start="20261226024000 +0800" stop="20261226024500 +0800" channel="cctv1">
     <title lang="zh">非遗里的中国-MV</title>
@@ -433,7 +439,7 @@
     <title lang="zh">国家荣光-2026-37</title>
   </programme>
   <programme start="20261226180700 +0800" stop="20261226185000 +0800" channel="cctv1">
-    <title lang="zh">2026寻味山海-沧浪吟</title>
+    <title lang="zh">2026寻味山海-21</title>
   </programme>
   <programme start="20261226185000 +0800" stop="20261226190000 +0800" channel="cctv1">
     <title lang="zh">秘境之眼-2026-353</title>
@@ -445,7 +451,7 @@
     <title lang="zh">焦点访谈</title>
   </programme>
   <programme start="20261226200500 +0800" stop="20261226220000 +0800" channel="cctv1">
-    <title lang="zh">中华考工记（第二季）-3</title>
+    <title lang="zh">专题节目-1</title>
   </programme>
   <programme start="20261226220000 +0800" stop="20261226223800 +0800" channel="cctv1">
     <title lang="zh">晚间新闻</title>
@@ -501,16 +507,16 @@
   <programme start="20261227120000 +0800" stop="20261227123400 +0800" channel="cctv1">
     <title lang="zh">新闻30分</title>
   </programme>
-  <programme start="20261227123400 +0800" stop="20261227141200 +0800" channel="cctv1">
-    <title lang="zh">中华考工记（第二季）-2</title>
+  <programme start="20261227123400 +0800" stop="20261227141500 +0800" channel="cctv1">
+    <title lang="zh">山水间的家（第五季）-8</title>
   </programme>
-  <programme start="20261227141200 +0800" stop="20261227145900 +0800" channel="cctv1">
+  <programme start="20261227141500 +0800" stop="20261227150200 +0800" channel="cctv1">
     <title lang="zh">疾风劲草10/12</title>
   </programme>
-  <programme start="20261227145900 +0800" stop="20261227155300 +0800" channel="cctv1">
+  <programme start="20261227150200 +0800" stop="20261227155500 +0800" channel="cctv1">
     <title lang="zh">疾风劲草11/12</title>
   </programme>
-  <programme start="20261227155300 +0800" stop="20261227164200 +0800" channel="cctv1">
+  <programme start="20261227155500 +0800" stop="20261227164200 +0800" channel="cctv1">
     <title lang="zh">疾风劲草12/12</title>
   </programme>
   <programme start="20261227164200 +0800" stop="20261227173300 +0800" channel="cctv1">
@@ -520,7 +526,7 @@
     <title lang="zh">国家荣光-2026-38</title>
   </programme>
   <programme start="20261227180400 +0800" stop="20261227185000 +0800" channel="cctv1">
-    <title lang="zh">2026寻味山海-泽乡曲</title>
+    <title lang="zh">2026寻味山海-22</title>
   </programme>
   <programme start="20261227185000 +0800" stop="20261227190000 +0800" channel="cctv1">
     <title lang="zh">秘境之眼-2026-354</title>
@@ -1230,10 +1236,10 @@
   <programme start="20261224064400 +0800" stop="20261224070900 +0800" channel="cctv3">
     <title lang="zh">文化十分-2026-257</title>
   </programme>
-  <programme start="20261224070900 +0800" stop="20261224081700 +0800" channel="cctv3">
+  <programme start="20261224070900 +0800" stop="20261224081600 +0800" channel="cctv3">
     <title lang="zh">跟着春晚游中国（宜宾篇）-1</title>
   </programme>
-  <programme start="20261224081700 +0800" stop="20261224095300 +0800" channel="cctv3">
+  <programme start="20261224081600 +0800" stop="20261224095300 +0800" channel="cctv3">
     <title lang="zh">笑有新生2026-4</title>
   </programme>
   <programme start="20261224095300 +0800" stop="20261224112400 +0800" channel="cctv3">
@@ -1263,22 +1269,22 @@
   <programme start="20261224180500 +0800" stop="20261224193000 +0800" channel="cctv3">
     <title lang="zh">开门大吉-2026-28</title>
   </programme>
-  <programme start="20261224193000 +0800" stop="20261224210700 +0800" channel="cctv3">
+  <programme start="20261224193000 +0800" stop="20261224210600 +0800" channel="cctv3">
     <title lang="zh">味你而来拾鲜季-9</title>
   </programme>
-  <programme start="20261224210700 +0800" stop="20261224223500 +0800" channel="cctv3">
+  <programme start="20261224210600 +0800" stop="20261224223400 +0800" channel="cctv3">
     <title lang="zh">越战越勇-2026-47</title>
   </programme>
-  <programme start="20261224223500 +0800" stop="20261224231200 +0800" channel="cctv3">
+  <programme start="20261224223400 +0800" stop="20261224231100 +0800" channel="cctv3">
     <title lang="zh">综艺喜乐汇-2026-1380 多彩少年 7</title>
   </programme>
-  <programme start="20261224231200 +0800" stop="20261224235800 +0800" channel="cctv3">
+  <programme start="20261224231100 +0800" stop="20261224235700 +0800" channel="cctv3">
     <title lang="zh">综艺喜乐汇-2026-1354 大河之水13/36</title>
   </programme>
-  <programme start="20261224235800 +0800" stop="20261225004400 +0800" channel="cctv3">
+  <programme start="20261224235700 +0800" stop="20261225004300 +0800" channel="cctv3">
     <title lang="zh">综艺喜乐汇-2026-1355 大河之水14/36</title>
   </programme>
-  <programme start="20261225004400 +0800" stop="20261225013000 +0800" channel="cctv3">
+  <programme start="20261225004300 +0800" stop="20261225013000 +0800" channel="cctv3">
     <title lang="zh">综艺喜乐汇-2026-1356 大河之水15/36</title>
   </programme>
   <programme start="20261225013000 +0800" stop="20261225022000 +0800" channel="cctv3">
@@ -3850,25 +3856,25 @@
     <title lang="zh">本集提要-心诉-第11集</title>
   </programme>
   <programme start="20261223193000 +0800" stop="20261223202700 +0800" channel="cctv8">
-    <title lang="zh">心诉11/30</title>
+    <title lang="zh">心诉第11集</title>
   </programme>
   <programme start="20261223202700 +0800" stop="20261223203200 +0800" channel="cctv8">
     <title lang="zh">本集提要-心诉-第12集</title>
   </programme>
   <programme start="20261223203200 +0800" stop="20261223213000 +0800" channel="cctv8">
-    <title lang="zh">心诉12/30</title>
+    <title lang="zh">心诉第12集</title>
   </programme>
   <programme start="20261223213000 +0800" stop="20261223213500 +0800" channel="cctv8">
     <title lang="zh">本集提要-广州风云-第15集</title>
   </programme>
   <programme start="20261223213500 +0800" stop="20261223222500 +0800" channel="cctv8">
-    <title lang="zh">广州风云15/36</title>
+    <title lang="zh">广州风云第15集</title>
   </programme>
   <programme start="20261223222500 +0800" stop="20261223222700 +0800" channel="cctv8">
     <title lang="zh">本集提要-广州风云-第16集</title>
   </programme>
   <programme start="20261223222700 +0800" stop="20261223231700 +0800" channel="cctv8">
-    <title lang="zh">广州风云16/36</title>
+    <title lang="zh">广州风云第16集</title>
   </programme>
   <programme start="20261223231700 +0800" stop="20261224000500 +0800" channel="cctv8">
     <title lang="zh">主角第39集</title>
@@ -3967,13 +3973,13 @@
     <title lang="zh">星推荐-2026年12月-24</title>
   </programme>
   <programme start="20261224192500 +0800" stop="20261224193000 +0800" channel="cctv8">
-    <title lang="zh">本集提要-心诉-13/30</title>
+    <title lang="zh">本集提要-心诉-第13集</title>
   </programme>
   <programme start="20261224193000 +0800" stop="20261224202700 +0800" channel="cctv8">
     <title lang="zh">心诉13/30</title>
   </programme>
   <programme start="20261224202700 +0800" stop="20261224203200 +0800" channel="cctv8">
-    <title lang="zh">本集提要-心诉-14/30</title>
+    <title lang="zh">本集提要-心诉-第14集</title>
   </programme>
   <programme start="20261224203200 +0800" stop="20261224213000 +0800" channel="cctv8">
     <title lang="zh">心诉14/30</title>
