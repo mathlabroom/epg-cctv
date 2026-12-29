@@ -3759,11 +3759,56 @@
   <programme start="20270104005600 +0800" stop="20270104025800 +0800" channel="cctv6">
     <title lang="zh">长安的荔枝</title>
   </programme>
-  <programme start="20270104025800 +0800" stop="20270104042900 +0800" channel="cctv6">
+  <programme start="20270104025800 +0800" stop="20270104042600 +0800" channel="cctv6">
     <title lang="zh">过云雨</title>
   </programme>
-  <programme start="20270104042900 +0800" stop="20270104062900 +0800" channel="cctv6">
+  <programme start="20270104042600 +0800" stop="20270104042900 +0800" channel="cctv6">
     <title lang="zh">小镇追凶</title>
+  </programme>
+  <programme start="20270104042900 +0800" stop="20270104075800 +0800" channel="cctv6">
+    <title lang="zh">小镇追凶</title>
+  </programme>
+  <programme start="20270104075800 +0800" stop="20270104093800 +0800" channel="cctv6">
+    <title lang="zh">花街皇后</title>
+  </programme>
+  <programme start="20270104093800 +0800" stop="20270104113000 +0800" channel="cctv6">
+    <title lang="zh">不见不散</title>
+  </programme>
+  <programme start="20270104113000 +0800" stop="20270104132000 +0800" channel="cctv6">
+    <title lang="zh">二子开店</title>
+  </programme>
+  <programme start="20270104132000 +0800" stop="20270104132600 +0800" channel="cctv6">
+    <title lang="zh">音乐电影欣赏</title>
+  </programme>
+  <programme start="20270104132600 +0800" stop="20270104151000 +0800" channel="cctv6">
+    <title lang="zh">傻冒经理</title>
+  </programme>
+  <programme start="20270104151000 +0800" stop="20270104164700 +0800" channel="cctv6">
+    <title lang="zh">武松</title>
+  </programme>
+  <programme start="20270104164700 +0800" stop="20270104183000 +0800" channel="cctv6">
+    <title lang="zh">虎山行</title>
+  </programme>
+  <programme start="20270104183000 +0800" stop="20270104201600 +0800" channel="cctv6">
+    <title lang="zh">战火归途</title>
+  </programme>
+  <programme start="20270104201600 +0800" stop="20270104220000 +0800" channel="cctv6">
+    <title lang="zh">血战迷魂岭</title>
+  </programme>
+  <programme start="20270104220000 +0800" stop="20270104221800 +0800" channel="cctv6">
+    <title lang="zh">中国电影报道2027-004</title>
+  </programme>
+  <programme start="20270104221800 +0800" stop="20270104222300 +0800" channel="cctv6">
+    <title lang="zh">中国福利彩票阳光开奖2027-01-04</title>
+  </programme>
+  <programme start="20270104222300 +0800" stop="20270104230000 +0800" channel="cctv6">
+    <title lang="zh">最后的警察（上）</title>
+  </programme>
+  <programme start="20270104230000 +0800" stop="20270104230100 +0800" channel="cctv6">
+    <title lang="zh">中国体育彩票阳光开奖2027-01-04</title>
+  </programme>
+  <programme start="20270104230100 +0800" stop="20270105010100 +0800" channel="cctv6">
+    <title lang="zh">最后的警察（下）</title>
   </programme>
   <programme start="20261229000700 +0800" stop="20261229004500 +0800" channel="cctv7">
     <title lang="zh">兵器面面观-2026-258</title>
@@ -7791,8 +7836,86 @@
   <programme start="20270104032400 +0800" stop="20270104034000 +0800" channel="cctv13">
     <title lang="zh">焦点访谈</title>
   </programme>
-  <programme start="20270104034000 +0800" stop="20270104054000 +0800" channel="cctv13">
+  <programme start="20270104034000 +0800" stop="20270104040000 +0800" channel="cctv13">
     <title lang="zh">每周质量报告</title>
+  </programme>
+  <programme start="20270104040000 +0800" stop="20270104041500 +0800" channel="cctv13">
+    <title lang="zh">新闻直播间</title>
+  </programme>
+  <programme start="20270104041500 +0800" stop="20270104050000 +0800" channel="cctv13">
+    <title lang="zh">世界周刊</title>
+  </programme>
+  <programme start="20270104050000 +0800" stop="20270104051600 +0800" channel="cctv13">
+    <title lang="zh">新闻直播间</title>
+  </programme>
+  <programme start="20270104051600 +0800" stop="20270104060000 +0800" channel="cctv13">
+    <title lang="zh">面对面</title>
+  </programme>
+  <programme start="20270104060000 +0800" stop="20270104090000 +0800" channel="cctv13">
+    <title lang="zh">朝闻天下</title>
+  </programme>
+  <programme start="20270104090000 +0800" stop="20270104091200 +0800" channel="cctv13">
+    <title lang="zh">新闻直播间</title>
+  </programme>
+  <programme start="20270104091200 +0800" stop="20270104100000 +0800" channel="cctv13">
+    <title lang="zh">世界周刊</title>
+  </programme>
+  <programme start="20270104100000 +0800" stop="20270104110000 +0800" channel="cctv13">
+    <title lang="zh">新闻直播间</title>
+  </programme>
+  <programme start="20270104110000 +0800" stop="20270104120000 +0800" channel="cctv13">
+    <title lang="zh">新闻直播间</title>
+  </programme>
+  <programme start="20270104120000 +0800" stop="20270104123300 +0800" channel="cctv13">
+    <title lang="zh">新闻30分</title>
+  </programme>
+  <programme start="20270104123300 +0800" stop="20270104130000 +0800" channel="cctv13">
+    <title lang="zh">法治在线</title>
+  </programme>
+  <programme start="20270104130000 +0800" stop="20270104140000 +0800" channel="cctv13">
+    <title lang="zh">新闻直播间</title>
+  </programme>
+  <programme start="20270104140000 +0800" stop="20270104141600 +0800" channel="cctv13">
+    <title lang="zh">新闻直播间</title>
+  </programme>
+  <programme start="20270104141600 +0800" stop="20270104150000 +0800" channel="cctv13">
+    <title lang="zh">面对面</title>
+  </programme>
+  <programme start="20270104150000 +0800" stop="20270104160000 +0800" channel="cctv13">
+    <title lang="zh">新闻直播间</title>
+  </programme>
+  <programme start="20270104160000 +0800" stop="20270104170000 +0800" channel="cctv13">
+    <title lang="zh">新闻直播间</title>
+  </programme>
+  <programme start="20270104170000 +0800" stop="20270104180000 +0800" channel="cctv13">
+    <title lang="zh">新闻直播间</title>
+  </programme>
+  <programme start="20270104180000 +0800" stop="20270104190000 +0800" channel="cctv13">
+    <title lang="zh">共同关注</title>
+  </programme>
+  <programme start="20270104190000 +0800" stop="20270104194000 +0800" channel="cctv13">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20270104194000 +0800" stop="20270104200000 +0800" channel="cctv13">
+    <title lang="zh">焦点访谈</title>
+  </programme>
+  <programme start="20270104200000 +0800" stop="20270104210000 +0800" channel="cctv13">
+    <title lang="zh">东方时空</title>
+  </programme>
+  <programme start="20270104210000 +0800" stop="20270104213000 +0800" channel="cctv13">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20270104213000 +0800" stop="20270104220000 +0800" channel="cctv13">
+    <title lang="zh">新闻1+1</title>
+  </programme>
+  <programme start="20270104220000 +0800" stop="20270104223000 +0800" channel="cctv13">
+    <title lang="zh">国际时讯</title>
+  </programme>
+  <programme start="20270104223000 +0800" stop="20270104230000 +0800" channel="cctv13">
+    <title lang="zh">环球视线</title>
+  </programme>
+  <programme start="20270104230000 +0800" stop="20270105010000 +0800" channel="cctv13">
+    <title lang="zh">24小时</title>
   </programme>
   <programme start="20261229000500 +0800" stop="20261229005500 +0800" channel="cctvchild">
     <title lang="zh">阵地-3/32</title>
